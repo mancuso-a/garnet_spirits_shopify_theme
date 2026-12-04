@@ -26,8 +26,16 @@
       "announcement-bar": {
         "type": "announcement-bar",
         "blocks": {
+          "offer_HkmE6n": {
+            "type": "offer",
+            "settings": {
+              "text": "Spedizione gratuita sopra 50 €",
+              "link": "shopify://collections/all"
+            }
+          },
           "offer_memFz9": {
             "type": "offer",
+            "disabled": true,
             "settings": {
               "text": "BLACK FRIDAY · -10% fino al 30 novembre",
               "link": "shopify://collections/all"
@@ -35,6 +43,7 @@
           },
           "offer_biDPh3": {
             "type": "offer",
+            "disabled": true,
             "settings": {
               "text": "BLACK FRIDAY · Spedizione gratuita fino al 30 novembre",
               "link": "shopify://collections/all"
@@ -49,6 +58,7 @@
           }
         },
         "block_order": [
+          "offer_HkmE6n",
           "offer_memFz9",
           "offer_biDPh3",
           "offer_UyKAmc"
