@@ -12,8 +12,8 @@
     "cb4189f4-4a70-4839-a3d3-2e4ec298134a": {
       "type": "main-page",
       "custom_css": [
-        ".about-hero {padding: 3rem 1.5rem 0.5rem; }",
-        ".about-body {padding: 0 1.5rem 1.5rem; text-align: center; }"
+        ".about-hero {padding: 3rem 1.5rem 0.5rem;}",
+        ".about-body {padding: 0 1.5rem 1.5rem; text-align: center;}"
       ],
       "settings": {}
     },
@@ -24,7 +24,7 @@
           "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
           "settings": {
             "form_id": "1313437",
-            "text_color": "#000000",
+            "text_color": "#FFFFFF",
             "button_background_color": "#8b1a1a",
             "button_label_color": "#ffffff",
             "links_color": "#c47a1e",
