@@ -72,6 +72,7 @@
       "age-gate": {
         "type": "age-gate",
         "settings": {
+          "logo": "shopify://shop_images/Garnet_Spirits_Logo__badge.png",
           "title": "Benvenuto",
           "message": "Questo sito contiene contenuti relativi a bevande alcoliche. Devi avere almeno 18 anni per accedere.",
           "accept_label": "Ho 18+ anni",
