@@ -11,6 +11,10 @@
   "sections": {
     "cb4189f4-4a70-4839-a3d3-2e4ec298134a": {
       "type": "main-page",
+      "custom_css": [
+        ".about-hero {padding: 3rem 1.5rem 0.5rem; }",
+        ".about-body {padding: 0 1.5rem 1.5rem; text-align: center; }"
+      ],
       "settings": {}
     },
     "forms": {
@@ -21,10 +25,10 @@
           "settings": {
             "form_id": "1313437",
             "text_color": "#000000",
-            "button_background_color": "#8B1A1A",
+            "button_background_color": "#8b1a1a",
             "button_label_color": "#ffffff",
-            "links_color": "#C47A1E",
-            "errors_color": "#C0392B",
+            "links_color": "#c47a1e",
+            "errors_color": "#c0392b",
             "text_alignment": "left",
             "form_alignment": "center",
             "padding_top": 0,
